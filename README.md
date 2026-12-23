@@ -4,7 +4,7 @@ Code accompanying
 
 > **[Generative models for simulation based filtering: Formulations and Empirical Comparisons](https://arxiv.org/abs/2609.16317)**
 > 
-> [Mohammad Al-Jarrah](https://sites.google.com/view/mohammadaljarrah), [Wei Deng](https://www.weideng.org), [Bamdad Hosseini](https://bamdadhosseini.org/), [Amirhossein Taghvaei](https://amirtag.github.io)
+> [Mohammad Al-Jarrah](https://mohd9485.github.io), [Wei Deng](https://www.weideng.org), [Bamdad Hosseini](https://bamdadhosseini.org/), [Amirhossein Taghvaei](https://amirtag.github.io)
 
 The paper gives a unified formulation of generative-model approaches to nonlinear
 filtering, in which the analysis (conditioning) step is realized by a **triangular
